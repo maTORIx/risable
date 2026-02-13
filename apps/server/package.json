@@ -1,0 +1,14 @@
+{
+  "name": "@risable/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@risable/agents": "workspace:*",
+    "@risable/core": "workspace:*"
+  }
+}

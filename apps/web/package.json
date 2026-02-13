@@ -1,0 +1,22 @@
+{
+  "name": "@risable/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "goober": "^2.1.16",
+    "lucide-preact": "^0.542.0",
+    "preact": "^10.27.2",
+    "zustand": "^5.0.8",
+    "wouter-preact": "^3.7.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "vite": "^7.1.3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "risable",
+  "private": true,
+  "packageManager": "bun@1.3.9",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "bun run typecheck:core && bun run typecheck:agents && bun run typecheck:ui && bun run typecheck:server && bun run typecheck:web",
+    "typecheck:core": "bun run --cwd packages/core typecheck",
+    "typecheck:agents": "bun run --cwd packages/agents typecheck",
+    "typecheck:ui": "bun run --cwd packages/ui typecheck",
+    "typecheck:server": "bun run --cwd apps/server typecheck",
+    "typecheck:web": "bun run --cwd apps/web typecheck",
+    "lint": "bun run typecheck",
+    "dev:server": "bun run --cwd apps/server dev",
+    "dev:web": "bun run --cwd apps/web dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "@types/node": "^24.3.0",
+    "bun-types": "^1.3.9"
+  }
+}
